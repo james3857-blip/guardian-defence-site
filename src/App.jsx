@@ -162,6 +162,19 @@ export default function App() {
         </div>
       </section>
 
+      <section id="news" className="mx-auto max-w-7xl px-6 pt-12 md:pt-16">
+        <div className="rounded-[2rem] border border-[#123f73]/20 bg-[#123f73]/5 p-7 shadow-sm md:p-10">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#123f73]">Ohio Law Update</p>
+          <h2 className="mt-3 text-2xl font-black md:text-3xl">Ohio SB 214 signed — suppressors, SBRs, and short-barreled shotguns</h2>
+          <p className="mt-4 text-lg leading-8 text-slate-600">
+            Gov. DeWine signed SB 214 on November 24, 2026. It takes suppressors, short-barreled rifles and short-barreled shotguns off Ohio's "dangerous ordnance" list. It takes effect in about 90 days (late Feb 2027), so nothing changes today — and it doesn't change federal law. If you've had questions about suppressors or SBRs in Ohio, this is the one to watch.
+          </p>
+          <p className="mt-4 text-base font-semibold text-slate-700">
+            Questions? Call or text <a href="tel:6143483879" className="text-[#123f73]">614-348-3879</a> or <a href="#contact" className="text-[#123f73]">send a message</a>. — James Williams, Guardian Defence Firearms Training, Columbus, OH
+          </p>
+        </div>
+      </section>
+
       <section id="courses" className="mx-auto max-w-7xl px-6 py-16 md:py-24">
         <div className="mb-12 max-w-2xl">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#123f73]">Courses</p>
